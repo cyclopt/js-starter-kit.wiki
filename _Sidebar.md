@@ -8,7 +8,6 @@ Table of Contents:
 7. [[CI and CD|Continuous-Integration-and-Continuous-Deployment]]
 8. [[Example Application|Example-Application]]
 10. [[Security|Security]] 
-11. [[Alternatives|Alternatives]]
 
 Under construction:
 - [[Docker and Cloud Deployment|Docker-and-Cloud-Deployment]]
