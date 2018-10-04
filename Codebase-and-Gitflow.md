@@ -83,9 +83,9 @@ It is a good practice to write good commit message and to include the issue numb
 ## Useful commands
 
 * Download reference cards: http://help.github.com/git-cheat-sheets/
-* git status
-* git branch -a
-* git remote -v
+* `git status` What has changed since the last commit?
+* `git branch -a` Check out all the branches (local and remote) 
+* `git remote -v` Checkout all the remotes
 
 ## Resources
 
