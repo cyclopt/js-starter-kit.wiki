@@ -7,7 +7,7 @@ Table of Contents:
 6. [[Testing|Testing]]
 7. [[CI and CD|Continuous-Integration-and-Continuous-Deployment]]
 8. [[Example Application|Example-Application]]
-10. [[Security|Security]] 
+10. [[Security|Security-and-Privacy]] 
 
 Under construction:
 - [[Docker and Cloud Deployment|Docker-and-Cloud-Deployment]]
