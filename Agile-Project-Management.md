@@ -77,6 +77,6 @@ The Sprint starts and the developers must deliver working and tested software th
 
 Through the CI/CD process every commit gets build, tested and deployed to the staging server.
 
-The PO (or the QA) then takes cards from the Delivered list and makes a quality assessment test. If the test passes the card is moved to the Accepted list else the card is re-opened and is moved to the Backlog.
+The PO (or the QA) then takes cards from the Delivered list and makes a quality assessment test. If the test passes the card is moved to the Accepted list else the card is re-opened and is moved to the Backlog. Accepted features are built, tested and deployed to the production server again through automation.
 
 While the Developers implement the features and correct the bugs, the PO prioritises the backlog, elicits new features and writes detailed descriptions and acceptance criteria for the issues.
