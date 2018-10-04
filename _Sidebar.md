@@ -5,8 +5,10 @@ Table of Contents:
 4. [[The MERN stack|The-MERN-stack]]
 5. [[Developer setup|Developer-setup]]
 6. [[Testing|Testing]]
-7. [[Docker and Cloud Deployment|Docker-and-Cloud-Deployment]]
-8. [[CI and CD|Continuous-Integration-and-Continuous-Deployment]]
-9. [[Example Application|Example-Application]]
+7. [[CI and CD|Continuous-Integration-and-Continuous-Deployment]]
+8. [[Example Application|Example-Application]]
 10. [[Security|Security]] 
 11. [[Alternatives|Alternatives]]
+
+Under construction:
+- [[Docker and Cloud Deployment|Docker-and-Cloud-Deployment]]
