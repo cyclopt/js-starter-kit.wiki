@@ -1,3 +1,0 @@
-- SEAF stuff from the security deliverable
-- Backups
-- Snapshots
