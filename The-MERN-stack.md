@@ -5,4 +5,4 @@ In this opinionated guide, our dev stack of choice if the MERN stack:
 - [React](https://reactjs.org/)
 - [Node.js](https://nodejs.org/en/)
 
-Add here stuff regarding the MERN stack apps and their architecture (front-end, back-end etc.).
+The details of the entire stack, folder structure, helper libraries etc. can be found in the [README.md](https://github.com/cyclopt/js-starter-kit) file of the present repository.
