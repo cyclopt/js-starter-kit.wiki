@@ -5,7 +5,7 @@ Tests are important. Period. Software without tests is considered legacy softwar
 - **Unit Tests**: Unit testing in JS focuses on testing a single function or module. Given a set of parameters the function should return an expected value. They also mock-up external dependencies like API requests, database calls or filesystem interactions.
 - **Integration Tests**: Integration testing, tests interactions between modules. Could be API tests or UI tests. Both of those test multiple modules in a single test case scenario.
 - **API Tests**: API testing tests automatically interactions (requests/responses) with the API.
-- **User Acceptance Tests**: User acceptance or UI testing, tests automatically interactions with the UI.
+- **User Acceptance Tests (UAT)**: User acceptance or UI testing, tests automatically interactions with the UI.
 - **Front-end/Back-end Tests**: Usually with front-end testing we mean UI testing and with back-end testing we mean API testing.
 - **Regression Tests**: Regression testing is running all the tests that exist and not only some recent ones we've built for a code we are building recently.
 - **Stress/Limit Tests**: Stress and limit testing are tests that use extreme parameters in unit testing or extreme behaviours in UI testing and check if the system handles them appropriately.
@@ -121,26 +121,15 @@ Testing thunks is more difficult, since we need to mock the store (with `redux-m
 
 To wrap up the technologies of our testing stack are:
 
-- Jest - basic testing framework
-
- - ως βασικό testing framework της γλώσσας JS, στην οποία βασίζεται η τεχνολογική μας στοίβα.
-- enzyme - ως βασικό front-end testing βοήθημα για την πλατφόρμα React
-- supertest  – ως βασική βιβλιοθήκη για API testing σε node.js εφαρμογές
-- puppeteer  – για προσομοίωση πλοηγού Chrome για τα UAT
-- nock  – mocks για http requests
-- jssa  – εργαλείο ανοικτού κώδικα για αναλύσεις στατικού τύπου της γλώσσας JS που περιέχει τις βιβλιοθήκες:
-  - eslint  – για  linting στη γλώσσα JavaScript
-  - jsinspect  – για την αναγνώριση κλώνων στον κώδικα
-  - npm audit  – για την αναγνώριση ευπαθών πακέτων λογισμικού
-  - sonarjs  – για ευριστικούς κανόνες ποιότητας κώδικα
-  - escomplex  – για υπολογισμό μετρικών πολυπλοκότητας κώδικα
-- npm-scripts  – για την αυτοματοποίηση διαφόρων εργασιών των προγραμματιστών
-- CircleCI  – εφαρμογή για Continuous Integration/Continuous Deployment
-- artillery  – για έλεγχο επιδόσεων
-- husky  – για την υλοποίηση hooks προγραμματιστικά (για παράδειγμα pre-commit hook)
-- cyclopt  – ποιότητα λογισμικού ως υπηρεσία
-- Nagios  – εφαρμογή για παρακολούθηση της διαθεσιμότητας των συστημάτων
-
+- Jest: as our basic testing framework
+- enzyme: as our basic front-end testing helper library for the React platform
+- supertest: as our basic API testing library
+- puppeteer: as our headless Chrome browser used for UAT
+- nock: mocks for http requests
+- npm-scripts: for automating tasks
+- TravsCI, CircleCI or Appveyor: as a continuous integration framework for running the tests continuously
+- artillery: for stress testing the web app
+- husky: for performing test using git hook (for example perform the test before every commit, pre-commit hook)
 
 # References
 
