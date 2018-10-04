@@ -33,6 +33,8 @@ For the cards on can use [the writing syntax of GitHub](https://help.github.com/
 
 Also cards can be assigned points. Usually cards have two points. Points estimated and points burned. Points estimated is a measure of the difficulty of the task, while points burned can help in the burn out chart or see how many points are remaining to be burned in a sprint.
 
+To track points of cards in GitHub you can use the [github-project-story-points](https://github.com/kyrcha/github-project-story-points) Chrome plugin.
+
 ### Incubator
 
 The Incubator usually holds incomplete feature in the form of notes, which the PO needs to convert into Issues/Features and move them to the Backlog column.
