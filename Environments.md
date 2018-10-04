@@ -10,3 +10,13 @@ Environments are also used for implementing the 3rd factor of a twelve factor ap
 - `API_KEY=abcdefghijklmnokqrstuvwxyz`
 
 **To test that your app is configured correctly:** _If your codebase is released in public, will any credentials be compromised?_
+
+Finally, a personal preference is to make the app crash if an env var is not set up correctly into the running environment, instead of assigning a default value. For example:
+
+**Do this**
+
+    process.env.NODE_ENV || throwErr('NODE_ENV is unset')
+
+**Don't do that**
+
+    process.env.NODE_ENV || 'development'
