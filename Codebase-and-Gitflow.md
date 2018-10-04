@@ -1,9 +1,9 @@
 # Codebase
 Based on the 1st factor of the twelve factor app, the codebase of our web, or else Software as a Service, application is tracked in a version control system like Git. 
 
-We are assuming that there is a one to one correlation between the app and a repo. Multiple codebases (and repos that is) is a distributed system and to that extend distributed twelve factor apps, while multiple apps sharing the same codebase is a violation of the twelve factor principle and instead dependencies should be used in order to share code between apps.
+We are assuming that there is a one to one correlation between the app and a repo. Multiple codebases (and repos that is) is a distributed system and to that extend distributed twelve factor apps, while multiple apps, sharing the same codebase, is a violation of the twelve factor principle and instead dependencies should be used in order to share code between apps.
 
-For every codebase though they are many deploys (running instances) of the app to different sites or else [[environments|Environments]]. The codebase is the same, but different versions may be deployed to different sites, based on which commits were active at the time of deployment.
+For every codebase, there can be many deploys (running instances) of the app to different sites or else [[environments|Environments]]. The codebase is the same, but different versions may be deployed to different sites, based on which commits were active at the time of deployment.
 
 # Gitflow
 
@@ -18,7 +18,7 @@ Other branches created locally (usually) and with shorter life span are:
 - Release branches
 - Hotfix branches
 
-The `master` branch is associated with the `production` environment, while branch `develop` holds the latest delivered development changes. In a continuous integration/continous delivery (CI/CD) system it will be the branch were the automatic build will come from and from where the codebase would be deployed to the `staging` environment.
+The `master` branch is associated with the `production` environment, while branch `develop` holds the latest delivered development changes. In a continuous integration/continuous delivery (CI/CD) system, the code in the `develop` branch will be automatically built, tested and deployed to the `staging` environment and the `master` to the production server.
 
 ## Setup
 
@@ -88,6 +88,8 @@ It is a good practice to write good commit message and to include the issue numb
 * git remote -v
 
 ## Resources
+
+There are many resources over the web for writing good commit messages. Be sure to check them and choose one style that suits you.
 
 * http://help.github.com/ (MUST)
 * http://help.github.com/git-cheat-sheets/ (MUST)
