@@ -1,9 +1,10 @@
+This page is under construction. Possible contents:
+
 - Docker
 - Docker files
 - Docker compose
-- Docker machine
 
-Cloud:
+## Cloud and docker section:
+
 - Digital Ocean
 - Heroku
-- IaaS
