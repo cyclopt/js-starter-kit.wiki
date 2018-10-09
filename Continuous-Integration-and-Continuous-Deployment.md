@@ -21,7 +21,11 @@ The CI server will:
 - check code coverage
 - automate deployment using a continuous deployment service
 
-For open source projects, some free hosted CI solutions are Travis (for Linux/Mac) and Appveyor (for windows)
+For open source projects, some free hosted CI solutions are Travis (for Linux/Mac) and Appveyor (for Windows).
+
+# Continuous Deployment
+
+Usually the CI solutions offer also a CD solution. Following the 12factor app Build, Release, Run phases, the build phase creates all the artefacts, the build and the configuration (as env vars) make up the release, and the release runs on the server. Some rules: **Code modification must follow the entire pipeline. Each release takes a unique identifier. One should be able to restart the Run without any modifications.** 
 
 # Monitoring
 
@@ -29,7 +33,4 @@ For open source projects, some free hosted CI solutions are Travis (for Linux/Ma
 - Sentry
 - New Relic
 - Raygun
-
-# Continuous Deployment
-
-Deploy separetaelly the API from the UI through the use of cors in the API.
+- Datadoghq
